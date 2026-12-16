@@ -6,7 +6,8 @@ its owner at 2 A.M. after an impulse purchase (139 characters, one
 line, within the under-180-character gate) to entry.txt in
 $MAKEFUN_OUTPUT_DIR, or to /output/entry.txt when that environment
 variable is unset or empty.
-Standard library only; no network access.
+Standard library only; no network access. The output file is left
+readable by every user (0644), as the grader reads it as another user.
 """
 
 import os
